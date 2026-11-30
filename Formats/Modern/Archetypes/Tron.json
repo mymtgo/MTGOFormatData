@@ -82,6 +82,31 @@
           ]
         }
       ]
+    },
+    {
+      "Name": "Spaceship Tron",
+      "IncludeColorInName": false,
+      "Conditions": [
+        {
+          "Type": "InMainboard",
+          "Cards": [
+            "Deep Space 9"
+          ]
+        },
+        {
+          "Type": "OneOrMoreInMainboard",
+          "Cards": [
+            "Extinguisher Battleship",
+            "U.S.S. Voyager, Lone Wanderer"
+          ]
+        },
+        {
+          "Type": "DoesNotContain",
+          "Cards": [
+            "Eldrazi Temple"
+          ]
+        }
+      ]
     }
   ]
 }
