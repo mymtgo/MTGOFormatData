@@ -1,6 +1,7 @@
 {
   "Name": "Food Chain",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

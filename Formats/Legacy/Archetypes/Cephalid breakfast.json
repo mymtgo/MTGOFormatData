@@ -1,6 +1,7 @@
 {
   "Name": "Cephalid breakfast",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

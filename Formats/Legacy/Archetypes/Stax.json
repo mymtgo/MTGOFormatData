@@ -1,6 +1,7 @@
 {
   "Name": "Stax",
   "IncludeColorInName": true,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "InMainboard",

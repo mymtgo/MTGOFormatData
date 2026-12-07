@@ -1,6 +1,7 @@
 {
   "Name": "Artos aggro",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

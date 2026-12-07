@@ -1,6 +1,7 @@
 {
     "Name": "Terragedon",
     "IncludeColorInName": true,
+    "Super": "midrange",
     "Conditions": [
         {
             "Type": "InMainboard",

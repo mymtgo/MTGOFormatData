@@ -1,6 +1,7 @@
 {
     "Name": "CracklingFlashback",
     "IncludeColorInName": false,
+    "Super": "tempo",
     "Conditions": [
         {
             "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
     "Name": "Hermit Druid",
     "IncludeColorInName": true,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Roots",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "GoryoReanimator",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

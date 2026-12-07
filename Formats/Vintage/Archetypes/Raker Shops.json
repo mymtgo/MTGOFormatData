@@ -1,6 +1,7 @@
 {
     "Name": "Raker Shops",
     "IncludeColorInName": false,
+    "Super": "ramp",
     "Conditions": [
         {
             "Type": "InMainboard",

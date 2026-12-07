@@ -1,6 +1,7 @@
 {
   "Name": "Ponza",
   "IncludeColorInName": true,
+  "Super": "ramp",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "SoulSisters",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

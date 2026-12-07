@@ -1,6 +1,7 @@
 {
     "Name": "Zoo",
     "IncludeColorInName": false,
+    "Super": "aggro",
     "Conditions": [
         {
             "Type": "InMainboard",

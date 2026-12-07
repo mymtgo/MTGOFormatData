@@ -1,6 +1,7 @@
 {
   "Name": "Sultai Graveyard",
   "IncludeColorInName": false,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

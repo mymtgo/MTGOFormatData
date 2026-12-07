@@ -1,6 +1,7 @@
 {
   "Name": "Rogues",
   "IncludeColorInName": false,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "InMainboard",

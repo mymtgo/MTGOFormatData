@@ -1,6 +1,7 @@
 {
   "Name": "Control",
   "IncludeColorInName": true,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "InMainboard",

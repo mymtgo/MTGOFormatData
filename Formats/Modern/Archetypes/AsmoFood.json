@@ -1,6 +1,7 @@
 {
   "Name": "AsmoFood",
   "IncludeColorInName": false,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

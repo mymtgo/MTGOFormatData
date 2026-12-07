@@ -1,6 +1,7 @@
 {
   "Name": "Ramp",
   "IncludeColorInName": true,
+  "Super": "ramp",
   "CommonCards": [
     "Nyxborn Hydra",
     "Eldrazi Repurposer",

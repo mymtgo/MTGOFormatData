@@ -1,6 +1,7 @@
 {
     "Name": "PO",
     "IncludeColorInName": false,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "InMainboard",

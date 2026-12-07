@@ -1,6 +1,7 @@
 {
   "Name": "VivienCombo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

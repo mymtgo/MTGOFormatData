@@ -1,6 +1,7 @@
 {
   "Name": "ThopterCombo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

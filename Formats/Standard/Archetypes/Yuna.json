@@ -1,6 +1,7 @@
 {
   "Name": "Yuna",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

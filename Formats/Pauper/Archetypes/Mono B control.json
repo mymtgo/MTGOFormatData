@@ -1,6 +1,7 @@
 {
   "Name": "Mono B control",
   "IncludeColorInName": false,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",
@@ -23,6 +24,7 @@
     {
       "Name": "Mono B Devotion",
       "IncludeColorInName": false,
+      "Super": "midrange",
       "Conditions": [
         {
           "Type": "InMainboard",

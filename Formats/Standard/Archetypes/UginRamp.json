@@ -1,6 +1,7 @@
 {
   "Name": "UginRamp",
   "IncludeColorInName": false,
+  "Super": "ramp",
   "Conditions": [
     {
       "Type": "InMainboard",

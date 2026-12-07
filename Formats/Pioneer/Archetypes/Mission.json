@@ -1,6 +1,7 @@
 {
   "Name": "Mission",
   "IncludeColorInName": true,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

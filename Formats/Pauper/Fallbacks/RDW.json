@@ -1,6 +1,7 @@
 {
   "Name": "Burn",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "CommonCards": [
     "Kessig Flamebreather",
     "Lightning Bolt",

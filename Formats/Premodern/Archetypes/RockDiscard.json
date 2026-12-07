@@ -1,6 +1,7 @@
 {
   "Name": "The Rock",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

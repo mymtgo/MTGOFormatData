@@ -1,6 +1,7 @@
 {
     "Name": "Terror",
     "IncludeColorInName": true,
+    "Super": "tempo",
     "Conditions": [
         {
             "Type" : "InMainboard",

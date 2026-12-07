@@ -1,6 +1,7 @@
 {
   "Name": "Sticker Goblin",
   "IncludeColorInName": true,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "MonoG Tyrant",
   "IncludeColorInName": false,
+  "Super": "ramp",
   "Conditions": [
     {
       "Type": "InMainboard",

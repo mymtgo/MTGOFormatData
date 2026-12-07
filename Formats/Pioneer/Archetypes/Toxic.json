@@ -1,6 +1,7 @@
 {
     "Name": "Toxic",
     "IncludeColorInName": true,
+    "Super": "aggro",
     "Conditions": [
           {
           "Type": "InMainboard",

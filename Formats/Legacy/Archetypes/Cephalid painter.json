@@ -1,6 +1,7 @@
 {
   "Name": "Cephalid Painter",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

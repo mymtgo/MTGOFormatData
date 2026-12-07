@@ -1,6 +1,7 @@
 {
   "Name": "Depths",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",
@@ -141,6 +142,7 @@
     {
       "Name": "Maverick",
       "IncludeColorInName": false,
+      "Super": "midrange",
       "Conditions": [
         {
           "Type": "InMainboard",
@@ -175,6 +177,7 @@
     {
       "Name": "Loam",
       "IncludeColorInName": true,
+      "Super": "control",
       "Conditions": [
         {
           "Type": "OneOrMoreInMainboard",

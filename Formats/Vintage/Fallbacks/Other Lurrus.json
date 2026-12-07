@@ -1,6 +1,7 @@
 {
   "Name": "Other Lurrus",
   "IncludeColorInName": false,
+  "Super": "control",
   "CommonCards": [
 	"Ancestral Recall",
 	"Brainstorm",

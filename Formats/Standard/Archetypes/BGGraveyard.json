@@ -1,6 +1,7 @@
 {
   "Name": "Graveyard",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

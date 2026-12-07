@@ -1,6 +1,7 @@
 {
   "Name": "Soldier Stompy",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

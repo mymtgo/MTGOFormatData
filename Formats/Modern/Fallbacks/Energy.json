@@ -1,6 +1,7 @@
 {
   "Name": "Energy",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "CommonCards": [
     "Guide of Souls",
     "Amped Raptor",

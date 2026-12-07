@@ -1,6 +1,7 @@
 {
     "Name": "Zombie Infestation",
     "IncludeColorInName": true,
+    "Super": "control",
     "Conditions": [
         {
             "Type": "InMainboard",

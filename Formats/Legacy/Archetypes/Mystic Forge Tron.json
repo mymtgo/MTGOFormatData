@@ -1,6 +1,7 @@
 {
   "Name": "Mystic Forge Tron",
   "IncludeColorInName": false,
+  "Super": "ramp",
   "Conditions": [
     {
       "Type": "InMainboard",

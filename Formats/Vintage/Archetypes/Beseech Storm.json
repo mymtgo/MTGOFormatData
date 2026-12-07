@@ -1,6 +1,7 @@
 {
     "Name": "Beseech Storm",
     "IncludeColorInName": false,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
     "Name": "Lurrus DRS",
     "IncludeColorInName": false,
+    "Super": "midrange",
     "Conditions": [
         {
             "Type": "InSideboard",

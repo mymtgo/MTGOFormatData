@@ -1,6 +1,7 @@
 {
   "Name": "Artifact Aggro",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

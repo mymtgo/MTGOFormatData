@@ -1,6 +1,7 @@
 {
     "Name": "Zur enchantement",
     "IncludeColorInName": false,
+    "Super": "midrange",
     "Conditions": [
         {
             "Type": "InMainboard",

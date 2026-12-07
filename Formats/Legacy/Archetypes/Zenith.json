@@ -1,6 +1,7 @@
 {
   "Name": "Zenith",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",
@@ -75,6 +76,7 @@
     {
       "Name": "Cradle Control",
       "IncludeColorInName": false,
+      "Super": "control",
       "Conditions": [
         {
           "Type": "InMainboard",

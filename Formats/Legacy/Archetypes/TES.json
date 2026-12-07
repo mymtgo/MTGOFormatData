@@ -1,6 +1,7 @@
 {
   "Name": "TES",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Lantern",
   "IncludeColorInName": false,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "InMainboard",

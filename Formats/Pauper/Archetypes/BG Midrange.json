@@ -1,6 +1,7 @@
 {
   "Name": "BG Midrange",
   "IncludeColorInName": false,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

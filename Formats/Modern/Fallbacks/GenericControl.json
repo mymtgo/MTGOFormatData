@@ -1,6 +1,7 @@
 {
   "Name": "GenericControl",
   "IncludeColorInName": true,
+  "Super": "control",
   "CommonCards": [
     "Cryptic Command",
     "Mana Leak",

@@ -1,6 +1,7 @@
 {
     "Name": "Serpentine Curve",
     "IncludeColorInName": false,
+    "Super": "control",
     "Conditions": [
         {
             "Type": "InMainboard",

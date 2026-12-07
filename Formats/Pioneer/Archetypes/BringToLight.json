@@ -1,6 +1,7 @@
 {
   "Name": "BringToLight",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

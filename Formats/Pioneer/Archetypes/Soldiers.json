@@ -1,6 +1,7 @@
 {
     "Name": "Soldiers",
     "IncludeColorInName": true,
+    "Super": "aggro",
     "Conditions": [
       {
         "Type": "InMainboard",

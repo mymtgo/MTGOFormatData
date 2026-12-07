@@ -1,6 +1,7 @@
 {
   "Name": "Nic Fit",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

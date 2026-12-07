@@ -1,6 +1,7 @@
 {
   "Name": "Azorius Control",
   "IncludeColorInName": false,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

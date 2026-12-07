@@ -1,6 +1,7 @@
 {
   "Name": "Deadly Brew Combo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

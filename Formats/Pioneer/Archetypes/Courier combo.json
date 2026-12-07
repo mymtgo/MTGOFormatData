@@ -1,6 +1,7 @@
 {
   "Name": "Courier Combo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

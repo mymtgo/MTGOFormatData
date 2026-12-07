@@ -1,6 +1,7 @@
 {
     "Name": "Goblins",
     "IncludeColorInName": true,
+    "Super": "aggro",
     "Conditions": [
         {
             "Type": "InMainboard",

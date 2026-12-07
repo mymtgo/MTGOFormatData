@@ -1,6 +1,7 @@
 {
   "Name": "Vampire",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

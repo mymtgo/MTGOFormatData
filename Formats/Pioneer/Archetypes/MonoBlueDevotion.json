@@ -1,6 +1,7 @@
 {
     "Name": "Mono Blue Devotion",
     "IncludeColorInName": false,
+    "Super": "tempo",
     "Conditions": [
       {
         "Type": "InMainboard",

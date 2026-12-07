@@ -1,6 +1,7 @@
 {
   "Name": "Lifegain",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

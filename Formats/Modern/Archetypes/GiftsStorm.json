@@ -1,6 +1,7 @@
 {
   "Name": "GiftsStorm",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

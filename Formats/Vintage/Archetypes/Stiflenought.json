@@ -1,6 +1,7 @@
 {
     "Name": "Stiflenought",
     "IncludeColorInName": false,
+    "Super": "tempo",
     "Conditions": [
         {
             "Type": "InMainboard",

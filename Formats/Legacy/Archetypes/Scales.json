@@ -1,6 +1,7 @@
 {
   "Name": "Scales",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

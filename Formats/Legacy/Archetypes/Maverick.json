@@ -1,6 +1,7 @@
 {
   "Name": "Maverick",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

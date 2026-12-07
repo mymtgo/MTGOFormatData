@@ -1,6 +1,7 @@
 {
   "Name": "BreachStorm",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

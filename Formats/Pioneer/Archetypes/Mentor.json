@@ -1,6 +1,7 @@
 {
   "Name": "Mentor",
   "IncludeColorInName": true,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "InMainboard",

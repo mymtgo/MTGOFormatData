@@ -1,6 +1,7 @@
 {
   "Name": "Veteran Rector",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     { "Type": "InMainboard", "Cards": ["Academy Rector"] },
     { "Type": "InMainboard", "Cards": ["Veteran Explorer"] }

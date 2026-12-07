@@ -1,6 +1,7 @@
 {
   "Name": "PyroPrison",
   "IncludeColorInName": false,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

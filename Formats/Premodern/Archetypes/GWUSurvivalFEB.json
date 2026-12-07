@@ -1,6 +1,7 @@
 {
     "Name": "GWU Survival FEB",
     "IncludeColorInName": true,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "InMainboard",

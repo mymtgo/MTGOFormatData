@@ -1,6 +1,7 @@
 {
     "Name": "Jewel Shops",
     "IncludeColorInName": false,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Other Aggro",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "CommonCards": [
 	"Archon of Emeria",
   "Thalia, Guardian of Thraben",

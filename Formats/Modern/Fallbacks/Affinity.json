@@ -1,6 +1,7 @@
 {
   "Name": "Affinity",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "CommonCards": [
     "Memnite",
     "Ornithopter",

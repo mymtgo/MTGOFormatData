@@ -1,6 +1,7 @@
 {
   "Name": "Sligh",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

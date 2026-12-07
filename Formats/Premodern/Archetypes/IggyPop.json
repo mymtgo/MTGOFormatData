@@ -1,6 +1,7 @@
 {
     "Name": "Iggy Pop",
     "IncludeColorInName": true,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "InMainboard",

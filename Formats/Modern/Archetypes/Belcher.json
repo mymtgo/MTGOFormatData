@@ -1,6 +1,7 @@
 {
   "Name": "Belcher",
   "IncludeColorInName": true,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

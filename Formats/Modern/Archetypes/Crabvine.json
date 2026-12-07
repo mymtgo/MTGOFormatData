@@ -1,6 +1,7 @@
 {
   "Name": "Crabvine",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Song of Creation",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

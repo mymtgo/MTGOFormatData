@@ -1,6 +1,7 @@
 {
   "Name": "Demons",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Midrange",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     { "Type": "InMainboard", "Cards": ["Tamiyo, Inquisitive Student"] },
     { "Type": "InMainboard", "Cards": ["Thoughtseize"] },

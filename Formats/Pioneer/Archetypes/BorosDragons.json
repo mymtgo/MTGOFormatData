@@ -1,6 +1,7 @@
 {
   "Name": "Dragons",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

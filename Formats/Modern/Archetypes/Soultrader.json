@@ -1,6 +1,7 @@
 {
   "Name": "Soultrader Combo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

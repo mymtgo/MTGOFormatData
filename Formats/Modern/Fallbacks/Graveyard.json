@@ -1,6 +1,7 @@
 {
   "Name": "Graveyard",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "CommonCards": [
     "Bloodghast",
     "Stitcher's Supplier",

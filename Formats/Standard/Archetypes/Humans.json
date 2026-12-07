@@ -1,6 +1,7 @@
 {
   "Name": "Humans",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Riddlesmith combo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

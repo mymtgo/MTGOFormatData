@@ -1,6 +1,7 @@
 {
   "Name": "Mind's Desire",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

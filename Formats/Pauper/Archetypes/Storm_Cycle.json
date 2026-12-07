@@ -1,6 +1,7 @@
 {
     "Name": "Cycle Storm",
     "IncludeColorInName": false,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "InMainboard",

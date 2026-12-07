@@ -1,6 +1,7 @@
 {
   "Name": "GreenDevotion",
   "IncludeColorInName": false,
+  "Super": "ramp",
   "Conditions": [
     {
       "Type": "InMainboard",

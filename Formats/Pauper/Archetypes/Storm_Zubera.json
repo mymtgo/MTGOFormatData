@@ -1,6 +1,7 @@
 {
     "Name": "Zubera Storm",
     "IncludeColorInName": false,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "OneOrMoreInMainboard",

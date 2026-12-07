@@ -1,6 +1,7 @@
 {
   "Name": "Pyromancer",
   "IncludeColorInName": false,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "InMainboard",

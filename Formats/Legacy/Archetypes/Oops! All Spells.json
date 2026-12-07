@@ -1,6 +1,7 @@
 {
   "Name": "Oops! All Spells",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

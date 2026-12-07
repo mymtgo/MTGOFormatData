@@ -1,6 +1,7 @@
 {
   "Name": "Draws",
   "IncludeColorInName": true,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "InMainboard",

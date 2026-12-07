@@ -1,6 +1,7 @@
 {
   "Name": "Spellementals",
   "IncludeColorInName": true,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "InMainboard",

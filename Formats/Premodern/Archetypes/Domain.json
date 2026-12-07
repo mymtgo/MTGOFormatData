@@ -1,6 +1,7 @@
 {
     "Name": "Domain",
     "IncludeColorInName": true,
+    "Super": "control",
     "Conditions": [
         {
             "Type": "InMainboard",

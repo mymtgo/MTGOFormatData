@@ -1,6 +1,7 @@
 {
   "Name": "Land Combo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

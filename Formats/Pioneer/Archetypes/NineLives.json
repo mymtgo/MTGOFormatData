@@ -1,6 +1,7 @@
 {
   "Name": "Nine Lives Combo",
   "IncludeColorInName": true,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

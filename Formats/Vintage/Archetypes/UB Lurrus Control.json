@@ -1,6 +1,7 @@
 {
     "Name": "UB Lurrus Control",
     "IncludeColorInName": false,
+    "Super": "control",
     "Conditions": [
         {
             "Type": "InSideboard",

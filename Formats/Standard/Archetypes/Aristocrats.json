@@ -1,6 +1,7 @@
 {
   "Name": "Aristocrats",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

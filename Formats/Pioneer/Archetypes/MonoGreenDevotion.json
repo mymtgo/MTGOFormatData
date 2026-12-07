@@ -1,6 +1,7 @@
 {
     "Name": "Mono Green Devotion",
     "IncludeColorInName": false,
+    "Super": "ramp",
     "Conditions": [
       {
         "Type": "InMainboard",

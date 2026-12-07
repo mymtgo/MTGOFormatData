@@ -1,6 +1,7 @@
 {
   "Name": "Lutri",
   "IncludeColorInName": true,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "InSideboard",

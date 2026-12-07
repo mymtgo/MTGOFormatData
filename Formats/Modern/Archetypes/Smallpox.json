@@ -1,6 +1,7 @@
 {
   "Name": "Smallpox",
   "IncludeColorInName": false,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "InMainboard",

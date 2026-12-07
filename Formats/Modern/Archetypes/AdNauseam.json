@@ -1,6 +1,7 @@
 {
   "Name": "AdNauseam",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

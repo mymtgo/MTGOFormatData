@@ -1,6 +1,7 @@
 {
     "Name": "Humility Prison",
     "IncludeColorInName": true,
+    "Super": "control",
     "Conditions": [
         {
             "Type": "InMainboard",

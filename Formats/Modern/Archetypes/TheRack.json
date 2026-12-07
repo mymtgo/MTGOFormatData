@@ -1,6 +1,7 @@
 {
   "Name": "TheRack",
   "IncludeColorInName": false,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

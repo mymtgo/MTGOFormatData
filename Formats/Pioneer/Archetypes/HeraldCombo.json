@@ -1,6 +1,7 @@
 {
   "Name": "Herald Combo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

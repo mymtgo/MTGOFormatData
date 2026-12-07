@@ -1,6 +1,7 @@
 {
   "Name": "GenericZoo",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "CommonCards": [
     "Akoum Hellhound",
     "Brushfire Elemental",

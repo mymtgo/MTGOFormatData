@@ -1,6 +1,7 @@
 {
   "Name": "Excruciator",
   "IncludeColorInName": true,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

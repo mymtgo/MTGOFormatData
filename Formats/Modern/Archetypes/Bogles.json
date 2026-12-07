@@ -1,6 +1,7 @@
 {
   "Name": "Bogles",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

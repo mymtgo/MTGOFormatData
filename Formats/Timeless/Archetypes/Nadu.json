@@ -1,6 +1,7 @@
 {
   "Name": "Nadu",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

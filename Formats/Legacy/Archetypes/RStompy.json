@@ -1,6 +1,7 @@
 {
   "Name": "Stompy",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

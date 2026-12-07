@@ -1,6 +1,7 @@
 {
     "Name": "Lurrus Vault Key",
     "IncludeColorInName": false,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "InSideboard",

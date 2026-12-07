@@ -1,6 +1,7 @@
 {
     "Name": "Tinker",
     "IncludeColorInName": false,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "DoesNotContainSideboard",

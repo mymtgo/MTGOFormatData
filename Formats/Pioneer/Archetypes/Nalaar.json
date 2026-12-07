@@ -1,6 +1,7 @@
 {
   "Name": "Nalaar",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

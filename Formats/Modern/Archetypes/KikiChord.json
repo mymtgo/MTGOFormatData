@@ -1,6 +1,7 @@
 {
   "Name": "KikiChord",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

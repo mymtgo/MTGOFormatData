@@ -1,6 +1,7 @@
 {
   "Name": "Uroza",
   "IncludeColorInName": false,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

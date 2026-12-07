@@ -1,6 +1,7 @@
 {
   "Name": "Convoke",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "RubyStorm",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

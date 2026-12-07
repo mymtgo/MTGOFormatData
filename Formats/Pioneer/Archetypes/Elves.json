@@ -1,6 +1,7 @@
 {
   "Name": "Elves",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

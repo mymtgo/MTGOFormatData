@@ -1,6 +1,7 @@
 {
   "Name": "Narset control",
   "IncludeColorInName": false,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "InMainboard",

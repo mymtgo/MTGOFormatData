@@ -1,6 +1,7 @@
 {
     "Name": "Pestilence Food",
     "IncludeColorInName": true,
+    "Super": "control",
     "Conditions": [
         {
             "Type": "InMainboard",

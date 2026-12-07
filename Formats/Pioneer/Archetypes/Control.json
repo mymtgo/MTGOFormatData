@@ -1,6 +1,7 @@
 {
   "Name": "Control",
   "IncludeColorInName": true,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",
@@ -31,6 +32,7 @@
     {
       "Name": "Lotus Control",
       "IncludeColorInName": true,
+      "Super": "combo",
       "Conditions": [
         {
           "Type": "InMainboard",

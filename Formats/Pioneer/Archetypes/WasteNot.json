@@ -1,6 +1,7 @@
 {
   "Name": "Waste Not",
   "IncludeColorInName": false,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Shredder",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

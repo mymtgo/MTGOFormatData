@@ -1,6 +1,7 @@
 {
     "Name": "Esper Legends",
     "IncludeColorInName": false,
+    "Super": "midrange",
     "Conditions": [
         {
             "Type": "InMainboard",

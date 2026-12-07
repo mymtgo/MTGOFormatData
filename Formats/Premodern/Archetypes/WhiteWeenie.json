@@ -1,6 +1,7 @@
 {
   "Name": "White Weenie",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     { "Type": "InMainboard", "Cards": ["Mother of Runes"] },
     { "Type": "OneOrMoreInMainboard", "Cards": ["Ramosian Sergeant", "Whipcorder", "Savannah Lions"] },

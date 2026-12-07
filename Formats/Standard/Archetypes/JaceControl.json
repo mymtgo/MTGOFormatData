@@ -1,6 +1,7 @@
 {
   "Name": "JaceControl",
   "IncludeColorInName": true,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "InMainboard",

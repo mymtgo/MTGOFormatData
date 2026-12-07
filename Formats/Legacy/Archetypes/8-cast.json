@@ -1,6 +1,7 @@
 {
   "Name": "Blue Artifacts",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

@@ -1,6 +1,7 @@
 {
     "Name": "Devourer Combo",
     "IncludeColorInName": true,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Eldrazi",
   "IncludeColorInName": false,
+  "Super": "ramp",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",
@@ -57,6 +58,7 @@
     {
       "Name": "Breach Eldrazi",
       "IncludeColorInName": false,
+      "Super": "combo",
       "Conditions": [
         {
           "Type": "InMainboard",
@@ -69,6 +71,7 @@
     {
       "Name": "Broodscale",
       "IncludeColorInName": false,
+      "Super": "combo",
       "Conditions": [
         {
           "Type": "InMainboard",
@@ -132,6 +135,7 @@
     {
       "Name": "Aggro Eldrazi",
       "IncludeColorInName": false,
+      "Super": "aggro",
       "Conditions": [
         {
           "Type": "InMainboard",
@@ -150,6 +154,7 @@
     {
       "Name": "Black Eldrazi",
       "IncludeColorInName": false,
+      "Super": "midrange",
       "Conditions": [
         {
           "Type": "InMainboard",

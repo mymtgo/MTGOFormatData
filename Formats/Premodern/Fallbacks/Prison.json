@@ -1,6 +1,7 @@
 {
     "Name": "Prison",
     "IncludeColorInName": true,
+    "Super": "control",
     "CommonCards": [
         "Sphere of Resistance",
         "Armageddon",

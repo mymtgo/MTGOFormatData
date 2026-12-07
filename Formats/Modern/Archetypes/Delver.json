@@ -1,6 +1,7 @@
 {
   "Name": "Delver",
   "IncludeColorInName": false,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "InMainboard",

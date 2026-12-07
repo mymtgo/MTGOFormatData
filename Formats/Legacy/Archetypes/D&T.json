@@ -1,6 +1,7 @@
 {
   "Name": "Death & Taxes",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

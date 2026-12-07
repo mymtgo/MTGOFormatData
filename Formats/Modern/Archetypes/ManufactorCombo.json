@@ -1,6 +1,7 @@
 {
   "Name": "ManufactorCombo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

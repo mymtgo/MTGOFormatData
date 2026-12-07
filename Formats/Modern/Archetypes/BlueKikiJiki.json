@@ -1,6 +1,7 @@
 {
   "Name": "KikiJiki",
   "IncludeColorInName": true,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

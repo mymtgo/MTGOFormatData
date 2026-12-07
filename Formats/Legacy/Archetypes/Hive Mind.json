@@ -1,6 +1,7 @@
 {
   "Name": "Hive Mind",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

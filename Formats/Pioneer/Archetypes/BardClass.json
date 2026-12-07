@@ -1,6 +1,7 @@
 {
   "Name": "Bard Class",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

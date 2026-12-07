@@ -1,6 +1,7 @@
 {
   "Name": "Artifacts",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "CommonCards": [
     "The Enigma Jewel",
     "Mazemind Tome",

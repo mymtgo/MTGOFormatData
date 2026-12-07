@@ -1,6 +1,7 @@
 {
   "Name": "CocoToolbox",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

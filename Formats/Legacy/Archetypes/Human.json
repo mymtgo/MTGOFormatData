@@ -1,6 +1,7 @@
 {
   "Name": "Human",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

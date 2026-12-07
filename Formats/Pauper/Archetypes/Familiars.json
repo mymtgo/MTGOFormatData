@@ -2,6 +2,7 @@
     
         "Name": "Familiars",
         "IncludeColorInName": true,
+        "Super": "combo",
         "Conditions": [
             {
                 "Type": "OneOrMoreInMainboard",

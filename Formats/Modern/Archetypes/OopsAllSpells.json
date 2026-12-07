@@ -1,6 +1,7 @@
 {
   "Name": "OopsAllSpells",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

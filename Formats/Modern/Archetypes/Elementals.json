@@ -1,6 +1,7 @@
 {
   "Name": "Elementals",
   "IncludeColorInName": false,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

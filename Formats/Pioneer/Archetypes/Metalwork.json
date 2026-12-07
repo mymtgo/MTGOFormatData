@@ -1,6 +1,7 @@
 {
   "Name": "Metalwork Combo",
   "IncludeColorInName": true,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

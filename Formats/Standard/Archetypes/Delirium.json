@@ -1,6 +1,7 @@
 {
   "Name": "Delirium",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

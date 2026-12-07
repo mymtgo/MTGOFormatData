@@ -1,6 +1,7 @@
 {
   "Name": "Omniscience",
   "IncludeColorInName": true,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

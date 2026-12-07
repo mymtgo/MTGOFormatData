@@ -1,6 +1,7 @@
 {
     "Name": "Reanimator",
     "IncludeColorInName": true,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "InMainboard",

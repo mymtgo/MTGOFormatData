@@ -1,6 +1,7 @@
 {
     "Name": "HardenedScales",
     "IncludeColorInName": true,
+    "Super": "aggro",
     "Conditions": [
       {
         "Type": "InMainboard",

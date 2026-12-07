@@ -1,6 +1,7 @@
 {
   "Name": "Mentor",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "DoesNotContain",

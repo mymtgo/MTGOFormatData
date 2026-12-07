@@ -1,6 +1,7 @@
 {
   "Name": "GenericTron",
   "IncludeColorInName": false,
+  "Super": "ramp",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

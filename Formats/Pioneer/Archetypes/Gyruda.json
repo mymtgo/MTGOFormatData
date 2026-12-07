@@ -1,6 +1,7 @@
 {
   "Name": "Gyruda",
   "IncludeColorInName": true,
+  "Super": "ramp",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "BigMana",
   "IncludeColorInName": true,
+  "Super": "ramp",
   "CommonCards": [
     "Ugin, the Spirit Dragon", 
     "Ulamog, the Ceaseless Hunger", 

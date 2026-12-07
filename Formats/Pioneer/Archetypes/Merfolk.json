@@ -1,6 +1,7 @@
 {
   "Name": "Merfolk",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

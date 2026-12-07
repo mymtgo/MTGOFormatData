@@ -1,6 +1,7 @@
 {
   "Name": "Combo",
   "IncludeColorInName": true,
+  "Super": "combo",
   "CommonCards": [
     "Samwise Gamgee",
     "Cauldron Familiar",

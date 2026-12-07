@@ -1,6 +1,7 @@
 {
   "Name": "Auras",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

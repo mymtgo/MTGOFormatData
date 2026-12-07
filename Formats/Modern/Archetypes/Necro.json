@@ -1,6 +1,7 @@
 {
   "Name": "Necrodominance",
   "IncludeColorInName": false,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

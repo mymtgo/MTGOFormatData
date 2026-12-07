@@ -1,6 +1,7 @@
 {
   "Name": "SelfBounce",
   "IncludeColorInName": true,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

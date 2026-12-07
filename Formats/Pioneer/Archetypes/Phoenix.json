@@ -1,6 +1,7 @@
 {
   "Name": "Phoenix",
   "IncludeColorInName": false,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "InMainboard",

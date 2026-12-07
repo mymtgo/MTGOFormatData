@@ -1,6 +1,7 @@
 {
   "Name": "Ad Nauseam Tendrils",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

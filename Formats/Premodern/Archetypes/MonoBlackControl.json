@@ -1,6 +1,7 @@
 {
   "Name": "Mono-Black Control",
   "IncludeColorInName": false,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "InMainboard",

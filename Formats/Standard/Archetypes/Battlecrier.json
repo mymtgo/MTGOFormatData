@@ -1,6 +1,7 @@
 {
   "Name": "Temur Battlecrier",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

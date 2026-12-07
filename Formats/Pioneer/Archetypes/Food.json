@@ -1,6 +1,7 @@
 {
   "Name": "Food",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

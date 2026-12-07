@@ -1,6 +1,7 @@
 {
   "Name": "Other Combo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "CommonCards": [
 	"Ancestral Recall",
 	"Brainstorm",

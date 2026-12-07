@@ -1,6 +1,7 @@
 {
   "Name": "InverterCombo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

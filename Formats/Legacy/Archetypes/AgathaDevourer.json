@@ -1,6 +1,7 @@
 {
   "Name": "Agatha Devourer Combo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

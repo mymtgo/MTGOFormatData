@@ -1,6 +1,7 @@
 {
     "Name": "Oculus",
     "IncludeColorInName": true,
+    "Super": "midrange",
     "Conditions": [
         { "Type": "InMainboard", "Cards": [ "Abhorrent Oculus" ] },
         { "Type": "DoesNotContain", "Cards": [ "Superior Spider-Man" ] },

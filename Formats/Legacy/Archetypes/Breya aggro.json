@@ -1,6 +1,7 @@
 {
   "Name": "Breya aggro",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

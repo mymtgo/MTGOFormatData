@@ -1,6 +1,7 @@
 {
   "Name": "Pirates",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Miracle",
   "IncludeColorInName": true,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "InMainboard",

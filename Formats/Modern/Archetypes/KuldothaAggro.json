@@ -1,6 +1,7 @@
 {
   "Name": "KuldothaAggro",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

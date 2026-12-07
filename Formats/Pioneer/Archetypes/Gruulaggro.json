@@ -1,6 +1,7 @@
 {
   "Name": "Gruul aggro",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

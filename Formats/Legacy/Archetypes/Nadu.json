@@ -1,6 +1,7 @@
 {
   "Name": "Nadu",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",
@@ -39,6 +40,7 @@
     {
       "Name": "Maverick",
       "IncludeColorInName": false,
+      "Super": "midrange",
       "Conditions": [
         {
           "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "OmnathControl",
   "IncludeColorInName": false,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

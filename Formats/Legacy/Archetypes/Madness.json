@@ -1,6 +1,7 @@
 {
   "Name": "Madness",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

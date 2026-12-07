@@ -1,6 +1,7 @@
 {
   "Name": "Mono G Aggro",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

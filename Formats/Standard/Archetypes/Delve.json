@@ -1,6 +1,7 @@
 {
     "Name": "Simic Tempo",
     "IncludeColorInName": false,
+    "Super": "tempo",
     "Conditions": [
         {
             "Type": "OneOrMoreInMainboard",

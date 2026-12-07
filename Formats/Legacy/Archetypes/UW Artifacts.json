@@ -1,6 +1,7 @@
 {
   "Name": "UW Artifacts",
   "IncludeColorInName": false,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

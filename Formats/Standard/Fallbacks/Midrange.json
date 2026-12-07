@@ -1,6 +1,7 @@
 {
   "Name": "Midrange",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "CommonCards": [
     "Mosswood Dreadknight",
     "Restless Cottage",

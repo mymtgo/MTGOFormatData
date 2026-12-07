@@ -1,6 +1,7 @@
 {
   "Name": "DomainZoo",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Energy",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

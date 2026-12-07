@@ -1,6 +1,7 @@
 {
   "Name": "Stompy",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "CommonCards": [
     "Steel Leaf Champion",
     "Bonecrusher Giant // Stomp",

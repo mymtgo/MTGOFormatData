@@ -1,6 +1,7 @@
 {
     "Name": "Land Spy",
     "IncludeColorInName": false,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "InMainboard",

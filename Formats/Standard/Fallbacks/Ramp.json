@@ -1,6 +1,7 @@
 {
   "Name": "Midrange",
   "IncludeColorInName": true,
+  "Super": "ramp",
   "CommonCards": [
     "Wrenn and Realmbreaker",
     "Courier's Briefcase",

@@ -1,6 +1,7 @@
 {
   "Name": "ReaShow",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Helm yorion",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

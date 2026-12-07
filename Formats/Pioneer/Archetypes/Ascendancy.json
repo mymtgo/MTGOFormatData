@@ -1,6 +1,7 @@
 {
   "Name": "Ascendancy",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

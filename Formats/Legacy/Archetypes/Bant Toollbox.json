@@ -1,6 +1,7 @@
 {
   "Name": "Bant Toollbox",
   "IncludeColorInName": false,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

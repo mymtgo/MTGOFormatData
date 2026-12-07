@@ -1,6 +1,7 @@
 {
   "Name": "GenericBlink",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "CommonCards": [
     "Yorion, Sky Nomad",
     "Soulherder",

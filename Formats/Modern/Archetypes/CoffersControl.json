@@ -1,6 +1,7 @@
 {
   "Name": "CoffersControl",
   "IncludeColorInName": false,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "InMainboard",

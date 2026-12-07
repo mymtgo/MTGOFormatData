@@ -1,6 +1,7 @@
 {
   "Name": "TwiddleStorm",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Transmogrify",
   "IncludeColorInName": true,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Aggro",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",
@@ -174,6 +175,7 @@
     {
       "Name": "BreachValue",
       "IncludeColorInName": false,
+      "Super": "tempo",
       "Conditions": [
         {
           "Type": "InMainboard",
@@ -192,6 +194,7 @@
     {
       "Name": "GenericMurktide",
       "IncludeColorInName": false,
+      "Super": "tempo",
       "Conditions": [
         {
           "Type": "InMainboard",

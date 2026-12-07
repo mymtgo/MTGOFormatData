@@ -1,6 +1,7 @@
 {
   "Name": "Lotus Strings",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

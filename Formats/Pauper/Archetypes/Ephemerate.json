@@ -1,6 +1,7 @@
 {
   "Name": "Ephemerate",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",
@@ -31,6 +32,7 @@
     {
       "Name": "Ephemerate Tron",
       "IncludeColorInName": false,
+      "Super": "control",
       "Conditions": [
         {
           "Type": "InMainboard",

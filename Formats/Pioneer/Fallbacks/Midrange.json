@@ -1,6 +1,7 @@
 {
   "Name": "Midrange",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "CommonCards": [
     "Fatal Push",
     "Bonecrusher Giant // Stomp",

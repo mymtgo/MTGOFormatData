@@ -1,6 +1,7 @@
 {
   "Name": "Sacrifice",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

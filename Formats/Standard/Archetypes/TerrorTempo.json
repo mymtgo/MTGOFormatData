@@ -1,6 +1,7 @@
 {
   "Name": "Tempo",
   "IncludeColorInName": true,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

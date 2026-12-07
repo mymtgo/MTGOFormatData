@@ -1,6 +1,7 @@
 {
   "Name": "Scapeshift",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainOrSideboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Jeskai Control",
   "IncludeColorInName": false,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

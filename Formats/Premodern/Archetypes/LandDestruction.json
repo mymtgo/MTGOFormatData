@@ -1,6 +1,7 @@
 {
     "Name": "Land Destruction",
     "IncludeColorInName": true,
+    "Super": "midrange",
     "Conditions": [
         {
             "Type": "InMainboard",

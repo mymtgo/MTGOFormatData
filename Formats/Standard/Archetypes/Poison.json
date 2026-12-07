@@ -1,6 +1,7 @@
 {
   "Name": "Poison",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

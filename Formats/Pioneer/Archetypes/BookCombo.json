@@ -1,6 +1,7 @@
 {
   "Name": "Book Midrange",
   "IncludeColorInName": true,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

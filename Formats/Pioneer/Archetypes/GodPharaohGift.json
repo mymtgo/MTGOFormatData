@@ -1,6 +1,7 @@
 {
   "Name": "God Pharaoh Gift",
   "IncludeColorInName": true,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

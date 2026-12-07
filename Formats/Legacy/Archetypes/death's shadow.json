@@ -1,6 +1,7 @@
 {
   "Name": "Death's Shadow",
   "IncludeColorInName": true,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "InMainboard",

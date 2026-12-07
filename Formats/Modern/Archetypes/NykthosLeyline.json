@@ -1,6 +1,7 @@
 {
   "Name": "NykthosLeyline",
   "IncludeColorInName": false,
+  "Super": "ramp",
   "Conditions": [
     {
       "Type": "InMainboard",

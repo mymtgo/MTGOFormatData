@@ -1,6 +1,7 @@
 {
   "Name": "Affinity",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

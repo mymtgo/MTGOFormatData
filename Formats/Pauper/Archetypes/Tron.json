@@ -1,6 +1,7 @@
 {
   "Name": "Tron",
   "IncludeColorInName": false,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "InMainboard",

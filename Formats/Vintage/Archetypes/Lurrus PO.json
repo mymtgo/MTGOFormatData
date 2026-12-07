@@ -1,6 +1,7 @@
 {
     "Name": "Lurrus PO",
     "IncludeColorInName": false,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "DoesNotContain",

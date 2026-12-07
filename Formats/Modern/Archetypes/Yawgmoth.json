@@ -1,6 +1,7 @@
 {
   "Name": "Yawgmoth",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

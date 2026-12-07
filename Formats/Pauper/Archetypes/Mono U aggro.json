@@ -1,6 +1,7 @@
 {
   "Name": "Mono U Aggro",
   "IncludeColorInName": false,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "InMainboard",

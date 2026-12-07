@@ -1,6 +1,7 @@
 {
   "Name": "Ritual",
   "IncludeColorInName": true,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

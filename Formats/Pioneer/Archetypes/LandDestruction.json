@@ -1,6 +1,7 @@
 {
   "Name": "Land Destruction",
   "IncludeColorInName": true,
+  "Super": "control",
   "Conditions": [
     { "Type": "InMainboard", "Cards": ["Cleansing Wildfire"] },
     { "Type": "InMainboard", "Cards": ["Erode"] }

@@ -1,6 +1,7 @@
 {
     "Name": "Turbo Fog",
     "IncludeColorInName": false,
+    "Super": "control",
     "Conditions": [
         {
             "Type" : "TwoOrMoreInMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Recor Combo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Infect",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

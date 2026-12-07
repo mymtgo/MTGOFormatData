@@ -1,6 +1,7 @@
 {
   "Name": "Thought Lash combo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

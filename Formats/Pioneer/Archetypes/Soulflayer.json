@@ -1,6 +1,7 @@
 {
   "Name": "Soulflayer",
   "IncludeColorInName": true,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

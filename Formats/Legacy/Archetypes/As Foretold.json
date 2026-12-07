@@ -1,6 +1,7 @@
 {
   "Name": "As Foretold",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Midrange",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",
@@ -15,6 +16,7 @@
     {
       "Name": "Cauldron",
       "IncludeColorInName": true,
+      "Super": "combo",
       "Conditions": [
         {
           "Type": "InMainboard",
@@ -28,11 +30,12 @@
           "Type": "DoesNotContainMainboard",
           "Cards": ["Artist's Talent"]
         }
-      ],
+      ]
     },
     {
       "Name": "Talent",
       "IncludeColorInName": true,
+      "Super": "combo",
       "Conditions": [
         {
           "Type": "InMainboard",
@@ -46,7 +49,7 @@
           "Type": "InMainboard",
           "Cards": ["Artist's Talent"]
         }
-      ],
+      ]
     }
   ]
 }

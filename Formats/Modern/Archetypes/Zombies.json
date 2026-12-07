@@ -1,6 +1,7 @@
 {
   "Name": "Zombies",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

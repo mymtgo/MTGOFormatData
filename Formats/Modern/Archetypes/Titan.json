@@ -1,6 +1,7 @@
 {
   "Name": "Titan",
   "IncludeColorInName": true,
+  "Super": "ramp",
   "Conditions": [
     {
       "Type": "InMainboard",
@@ -55,6 +56,7 @@
     {
       "Name": "AmuletTitan",
       "IncludeColorInName": false,
+      "Super": "combo",
       "Conditions": [
         {
           "Type": "InMainboard",
@@ -87,6 +89,7 @@
     {
       "Name": "BreachTitan",
       "IncludeColorInName": false,
+      "Super": "combo",
       "Conditions": [
         {
           "Type": "InMainboard",

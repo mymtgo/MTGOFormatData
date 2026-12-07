@@ -1,6 +1,7 @@
 {
     "Name": "Survival Welder",
     "IncludeColorInName": true,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "InMainboard",

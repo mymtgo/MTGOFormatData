@@ -1,6 +1,7 @@
 {
   "Name": "Stoneblade",
   "IncludeColorInName": false,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

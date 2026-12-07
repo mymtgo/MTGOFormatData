@@ -1,6 +1,7 @@
 {
   "Name": "Wizards",
   "IncludeColorInName": true,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Faeries",
   "IncludeColorInName": true,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "InMainboard",

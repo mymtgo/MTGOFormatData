@@ -1,6 +1,7 @@
 {
   "Name": "Scam",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "CommonCards": [
     "Grief",
     "Solitude",

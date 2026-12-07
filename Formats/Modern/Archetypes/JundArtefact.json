@@ -1,6 +1,7 @@
 {
     "Name": "Jund Artefact",
     "IncludeColorInName": false,
+    "Super": "midrange",
     "Conditions": [
         {
             "Type": "OneOrMoreInMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Eldrazi",
   "IncludeColorInName": false,
+  "Super": "ramp",
   "Conditions": [
     {
       "Type": "InMainboard",

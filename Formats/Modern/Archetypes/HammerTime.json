@@ -1,6 +1,7 @@
 {
   "Name": "HammerTime",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

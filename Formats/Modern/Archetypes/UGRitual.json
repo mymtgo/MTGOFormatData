@@ -1,6 +1,7 @@
 {
   "Name": "Simic Ritual",
   "IncludeColorInName": false,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

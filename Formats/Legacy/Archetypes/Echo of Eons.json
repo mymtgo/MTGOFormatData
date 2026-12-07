@@ -1,6 +1,7 @@
 {
   "Name": "Echo of Eons",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

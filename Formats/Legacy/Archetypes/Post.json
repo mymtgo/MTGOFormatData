@@ -1,6 +1,7 @@
 {
   "Name": "Post",
   "IncludeColorInName": false,
+  "Super": "ramp",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Bloodforged",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

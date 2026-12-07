@@ -1,6 +1,7 @@
 {
   "Name": "Prowess",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

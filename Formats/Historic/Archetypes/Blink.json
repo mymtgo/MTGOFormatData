@@ -1,6 +1,7 @@
 {
   "Name": "Blink",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

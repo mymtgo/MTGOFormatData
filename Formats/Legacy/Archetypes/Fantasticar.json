@@ -1,6 +1,7 @@
 {
   "Name": "Fantasticar",
   "IncludeColorInName": false,
+  "Super": "tempo",
   "Conditions": [
     { "Type": "InMainboard", "Cards": ["The Fantasticar"] },
     { "Type": "InMainboard", "Cards": ["Lotus Petal"] },

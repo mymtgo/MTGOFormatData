@@ -1,6 +1,7 @@
 {
     "Name": "Gro-A-Tog",
     "IncludeColorInName": true,
+    "Super": "tempo",
     "Conditions": [
         {
             "Type": "OneOrMoreInMainboard",

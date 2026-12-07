@@ -1,6 +1,7 @@
 {
   "Name": "AssaultLoam",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

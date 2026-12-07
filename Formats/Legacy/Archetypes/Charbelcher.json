@@ -1,6 +1,7 @@
 {
   "Name": "Charbelcher",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

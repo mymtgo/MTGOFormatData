@@ -1,6 +1,7 @@
 {
   "Name": "EnigmaticIncarnation",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

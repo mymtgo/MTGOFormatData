@@ -1,6 +1,7 @@
 {
   "Name": "Samwise",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

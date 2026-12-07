@@ -1,6 +1,7 @@
 {
     "Name": "Galvanic Storm",
     "IncludeColorInName": false,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "InMainboard",

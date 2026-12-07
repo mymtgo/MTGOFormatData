@@ -1,6 +1,7 @@
 {
   "Name": "OracleSpoils",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

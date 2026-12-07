@@ -1,6 +1,7 @@
 {
   "Name": "GlimpseCombo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

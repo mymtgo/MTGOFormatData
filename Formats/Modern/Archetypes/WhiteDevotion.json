@@ -1,6 +1,7 @@
 {
   "Name": "WhiteDevotion",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

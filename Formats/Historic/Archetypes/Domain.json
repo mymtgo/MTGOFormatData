@@ -1,6 +1,7 @@
 {
   "Name": "Domain",
   "IncludeColorInName": false,
+  "Super": "ramp",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

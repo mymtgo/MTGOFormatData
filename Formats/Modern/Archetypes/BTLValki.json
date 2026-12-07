@@ -1,6 +1,7 @@
 {
   "Name": "BTLValki",
   "IncludeColorInName": false,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InSideboard",

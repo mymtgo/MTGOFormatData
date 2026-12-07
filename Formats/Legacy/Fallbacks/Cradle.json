@@ -1,6 +1,7 @@
 {
   "Name": "Cradle Control",
   "IncludeColorInName": true,
+  "Super": "control",
   "CommonCards": [
     "Badgermole Cub",
     "Wight of the Reliquary",

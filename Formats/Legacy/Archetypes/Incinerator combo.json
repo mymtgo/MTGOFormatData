@@ -1,6 +1,7 @@
 {
   "Name": "Incinerator combo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

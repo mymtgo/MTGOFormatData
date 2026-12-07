@@ -1,6 +1,7 @@
 {
   "Name": "Red Madness",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

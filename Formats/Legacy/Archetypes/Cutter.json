@@ -1,6 +1,7 @@
 {
   "Name": "Cutter",
   "IncludeColorInName": true,
+  "Super": "tempo",
   "Conditions": [
     { "Type": "InMainboard", "Cards": ["Cori-Steel Cutter"] },
     { "Type": "InMainboard", "Cards": ["Brainstorm"] }

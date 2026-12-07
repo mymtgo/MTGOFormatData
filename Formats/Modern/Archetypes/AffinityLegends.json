@@ -1,6 +1,7 @@
 {
   "Name": "Affinity Legends",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Elementals",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "CommonCards": [
     "Sunderflock",
     "Vibrance",

@@ -1,6 +1,7 @@
 {
   "Name": "Lizards",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

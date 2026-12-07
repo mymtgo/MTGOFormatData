@@ -1,6 +1,7 @@
 {
   "Name": "HeliodCombo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

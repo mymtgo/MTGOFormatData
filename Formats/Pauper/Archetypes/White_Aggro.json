@@ -1,6 +1,7 @@
 {
     "Name": "White Aggro",
     "IncludeColorInName": false,
+    "Super": "aggro",
     "Conditions": [
         {
             "Type": "OneOrMoreInMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Gyruda combo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

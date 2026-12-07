@@ -1,6 +1,7 @@
 {
   "Name": "Mystic Forge Combo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

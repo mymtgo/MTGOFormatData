@@ -1,6 +1,7 @@
 {
   "Name": "AirbendingCombo",
   "IncludeColorInName": true,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

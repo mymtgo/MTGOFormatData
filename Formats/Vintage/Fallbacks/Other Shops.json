@@ -1,6 +1,7 @@
 {
   "Name": "Other Shops",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "CommonCards": [
 	"Mishra's Workshop",
   "Patchwork Automaton",

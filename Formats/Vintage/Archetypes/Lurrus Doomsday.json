@@ -1,6 +1,7 @@
 {
     "Name": "Lurrus Doomsday",
     "IncludeColorInName": false,
+    "Super": "combo",
     "Conditions": [
         {
             "Type": "InMainboard",

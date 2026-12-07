@@ -1,6 +1,7 @@
 {
   "Name": "BushwhackerZoo",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

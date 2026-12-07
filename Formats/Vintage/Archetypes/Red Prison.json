@@ -1,6 +1,7 @@
 {
     "Name": "Red Prison",
     "IncludeColorInName": false,
+    "Super": "control",
     "Conditions": [
         {
             "Type": "InMainboard",

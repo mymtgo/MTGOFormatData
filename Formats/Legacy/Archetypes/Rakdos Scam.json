@@ -1,6 +1,7 @@
 {
   "Name": "Rakdos Scam",
   "IncludeColorInName": false,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

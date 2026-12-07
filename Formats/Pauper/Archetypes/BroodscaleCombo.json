@@ -1,6 +1,7 @@
 {
   "Name": "Broodscale Combo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

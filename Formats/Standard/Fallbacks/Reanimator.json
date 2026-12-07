@@ -1,6 +1,7 @@
 {
   "Name": "Reanimator",
   "IncludeColorInName": false,
+  "Super": "combo",
   "CommonCards": [
     "Overlord of the Balemurk",
     "Superior Spider-Man",

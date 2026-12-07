@@ -1,6 +1,7 @@
 {
   "Name": "GenericMidrange",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "CommonCards": [
     "Bloodbraid Elf",
     "Scavenging Ooze",

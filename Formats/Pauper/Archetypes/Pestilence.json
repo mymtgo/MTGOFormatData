@@ -1,6 +1,7 @@
 {
   "Name": "Pestilence",
   "IncludeColorInName": true,
+  "Super": "control",
   "Conditions": [
     {
       "Type": "InMainboard",

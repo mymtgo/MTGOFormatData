@@ -1,6 +1,7 @@
 {
   "Name": "Slivers",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

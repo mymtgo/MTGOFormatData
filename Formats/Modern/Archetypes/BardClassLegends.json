@@ -1,6 +1,7 @@
 {
   "Name": "BardClassLegends",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

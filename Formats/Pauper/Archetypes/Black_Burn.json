@@ -1,6 +1,7 @@
 {
   "Name": "Black Burn",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

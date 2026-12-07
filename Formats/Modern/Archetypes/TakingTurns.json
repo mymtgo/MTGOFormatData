@@ -1,6 +1,7 @@
 {
   "Name": "TakingTurns",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

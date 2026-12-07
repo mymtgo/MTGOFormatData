@@ -1,6 +1,7 @@
 {
   "Name": "Dragon Stompy",
   "IncludeColorInName": false,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

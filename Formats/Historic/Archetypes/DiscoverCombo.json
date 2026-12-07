@@ -1,6 +1,7 @@
 {
   "Name": "DiscoverCombo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Greasefang",
   "IncludeColorInName": true,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

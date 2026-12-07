@@ -1,6 +1,7 @@
 {
   "Name": "Metalcraft",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     { "Type": "InMainboard", "Cards": ["Ardent Recruit"] },
     { "Type": "InMainboard", "Cards": ["Ancient Den"] }

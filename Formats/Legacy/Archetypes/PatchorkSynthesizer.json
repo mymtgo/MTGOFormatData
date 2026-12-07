@@ -1,6 +1,7 @@
 {
   "Name": "Patchwork Synthesizer",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

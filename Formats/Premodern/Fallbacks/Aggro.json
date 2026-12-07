@@ -1,6 +1,7 @@
 {
     "Name": "Aggro",
     "IncludeColorInName": true,
+    "Super": "aggro",
     "CommonCards": [
         "Lightning Bolt",
         "Mogg Fanatic",

@@ -1,6 +1,7 @@
 {
   "Name": "UrzaOko",
   "IncludeColorInName": false,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

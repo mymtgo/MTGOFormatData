@@ -1,6 +1,7 @@
 {
   "Name": "MUD",
   "IncludeColorInName": false,
+  "Super": "ramp",
   "Conditions": [
     {
       "Type": "InMainboard",

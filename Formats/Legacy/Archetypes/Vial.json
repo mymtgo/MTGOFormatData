@@ -1,6 +1,7 @@
 {
   "Name": "Vial",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "DoesNotContainMainboard",

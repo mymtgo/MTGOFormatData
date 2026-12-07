@@ -1,6 +1,7 @@
 {
   "Name": "Devastating Dreams",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

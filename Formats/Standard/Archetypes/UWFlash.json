@@ -1,6 +1,7 @@
 {
   "Name": "Flash",
   "IncludeColorInName": true,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "InMainboard",

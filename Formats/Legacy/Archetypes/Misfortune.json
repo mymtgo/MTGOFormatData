@@ -1,6 +1,7 @@
 {
   "Name": "Misfortune",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "DoesNotContain",

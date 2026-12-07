@@ -1,6 +1,7 @@
 {
   "Name": "Lessons",
   "IncludeColorInName": true,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

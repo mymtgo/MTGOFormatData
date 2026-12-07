@@ -1,6 +1,7 @@
 {
     "Name": "Initiative",
     "IncludeColorInName": false,
+    "Super": "midrange",
     "Conditions": [
         {
             "Type": "InMainboard",

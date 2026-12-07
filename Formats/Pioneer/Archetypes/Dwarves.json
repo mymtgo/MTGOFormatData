@@ -1,6 +1,7 @@
 {
   "Name": "Dwarves",
   "IncludeColorInName": true,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

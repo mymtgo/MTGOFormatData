@@ -1,6 +1,7 @@
 {
   "Name": "Creative combo",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

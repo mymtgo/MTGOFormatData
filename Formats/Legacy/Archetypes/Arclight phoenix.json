@@ -1,6 +1,7 @@
 {
   "Name": "Arclight Phoenix",
   "IncludeColorInName": true,
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "InMainboard",

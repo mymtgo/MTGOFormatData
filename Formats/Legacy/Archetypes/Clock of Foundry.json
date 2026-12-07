@@ -1,6 +1,7 @@
 {
   "Name": "Clock of Foundry",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

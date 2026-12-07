@@ -1,6 +1,7 @@
 {
     "Name": "Midrange",
     "IncludeColorInName": true,
+    "Super": "midrange",
     "CommonCards": [
         "Sylvan Library",
         "Call of the Herd",

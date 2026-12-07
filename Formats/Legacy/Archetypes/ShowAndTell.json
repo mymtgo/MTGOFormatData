@@ -1,6 +1,7 @@
 {
   "Name": "Show and Tell",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

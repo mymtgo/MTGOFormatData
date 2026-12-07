@@ -1,6 +1,7 @@
 {
   "Name": "WitherBloom",
   "IncludeColorInName": false,
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Burn",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",

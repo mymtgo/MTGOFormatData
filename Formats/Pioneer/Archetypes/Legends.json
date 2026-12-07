@@ -1,6 +1,7 @@
 {
   "Name": "Legends",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     { "Type": "InMainboard", "Cards": ["Plaza of Heroes"] },
     { "Type": "InMainboard", "Cards": ["Raffine, Scheming Seer"] }

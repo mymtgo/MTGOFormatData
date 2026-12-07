@@ -1,6 +1,7 @@
 {
   "Name": "Ensoul",
   "IncludeColorInName": false,
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

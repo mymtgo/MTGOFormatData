@@ -1,6 +1,7 @@
 {
     "Name": "Deadguy Ale",
     "IncludeColorInName": true,
+    "Super": "midrange",
     "Conditions": [
         {
             "Type": "InMainboard",

@@ -1,6 +1,7 @@
 {
   "Name": "Initiative",
   "IncludeColorInName": true,
+  "Super": "midrange",
   "Conditions": [
     { "Type": "OneOrMoreInMainboard", "Cards": ["Undermountain Adventurer", "Seasoned Dungeoneer", "Caves of Chaos Adventurer", "White Plume Adventurer"] },
     { "Type": "InMainboard", "Cards": ["Ancient Tomb"] }
