@@ -1,0 +1,14 @@
+{
+  "Name": "Mission",
+  "IncludeColorInName": true,
+  "Conditions": [
+    {
+      "Type": "InMainboard",
+      "Cards": ["Anthropological Mission"]
+    },
+    {
+      "Type": "InMainboard",
+      "Cards": ["Stormchaser's Talent"]
+    }
+  ]
+}

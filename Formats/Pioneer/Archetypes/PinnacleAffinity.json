@@ -1,0 +1,10 @@
+{
+  "Name": "Pinnacle Affinity",
+  "IncludeColorInName": false,
+  "Conditions": [
+    {
+      "Type": "InMainboard",
+      "Cards": ["Pinnacle Emissary"]
+    }
+  ]
+}

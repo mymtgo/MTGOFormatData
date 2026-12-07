@@ -1,0 +1,14 @@
+{
+  "Name": "Darklight",
+  "IncludeColorInName": true,
+  "Conditions": [
+    {
+      "Type": "InMainboard",
+      "Cards": ["Darklight Phoenix"]
+    },
+    {
+      "Type": "InMainboard",
+      "Cards": ["Eyetwitch"]
+    }
+  ]
+}

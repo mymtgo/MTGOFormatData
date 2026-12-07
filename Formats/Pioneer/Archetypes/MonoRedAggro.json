@@ -9,9 +9,10 @@
       ]
     },
     {
-      "Type": "InMainboard",
+      "Type": "OneOrMoreInMainboard",
       "Cards": [
-        "Soul-Scar Mage"
+        "Soul-Scar Mage",
+        "Emberheart Challenger"
       ]
     },
     {
