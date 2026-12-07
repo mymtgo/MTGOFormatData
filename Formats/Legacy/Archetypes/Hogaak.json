@@ -1,7 +1,7 @@
 {
   "Name": "Hogaak",
   "IncludeColorInName": true,
-  "Super": "aggro",
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

@@ -1,7 +1,7 @@
 {
   "Name": "Shadow",
   "IncludeColorInName": true,
-  "Super": "midrange",
+  "Super": "tempo",
   "Conditions": [
     {
       "Type": "InMainboard",

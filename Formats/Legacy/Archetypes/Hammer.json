@@ -1,7 +1,7 @@
 {
   "Name": "Hammer",
   "IncludeColorInName": true,
-  "Super": "aggro",
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

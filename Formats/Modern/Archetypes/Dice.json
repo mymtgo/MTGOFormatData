@@ -1,7 +1,7 @@
 {
   "Name": "DiceFactory",
   "IncludeColorInName": false,
-  "Super": "combo",
+  "Super": "ramp",
   "Conditions": [
     {
       "Type": "InMainboard",

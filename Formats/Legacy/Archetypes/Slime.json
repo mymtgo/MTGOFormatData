@@ -1,7 +1,7 @@
 {
   "Name": "Slime",
   "IncludeColorInName": false,
-  "Super": "aggro",
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

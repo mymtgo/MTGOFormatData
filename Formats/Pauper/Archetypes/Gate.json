@@ -1,7 +1,7 @@
 {
   "Name": "Gates",
   "IncludeColorInName": false,
-  "Super": "control",
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "OneOrMoreInMainboard",
@@ -21,6 +21,7 @@
     {
       "Name": "Caw Gates",
       "IncludeColorInName": false,
+      "Super": "control",
       "Conditions": [
         {
           "Type": "InMainboard",

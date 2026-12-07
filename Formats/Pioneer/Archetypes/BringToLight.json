@@ -28,6 +28,7 @@
     {
       "Name": "NivToLight",
       "IncludeColorInName": false,
+      "Super": "midrange",
       "Conditions": [
         {
           "Type": "InMainboard",

@@ -1,7 +1,7 @@
 {
     "Name": "Tireless Tribe",
     "IncludeColorInName": true,
-    "Super": "combo",
+    "Super": "aggro",
     "Conditions": [
         {
             "Type": "InMainboard",

@@ -1,7 +1,7 @@
 {
     "Name": "Sphere Shops",
     "IncludeColorInName": false,
-    "Super": "control",
+    "Super": "aggro",
     "Conditions": [
         {
             "Type": "InMainboard",

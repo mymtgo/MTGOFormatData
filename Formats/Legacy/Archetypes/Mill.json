@@ -1,7 +1,7 @@
 {
   "Name": "Mill",
   "IncludeColorInName": true,
-  "Super": "control",
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

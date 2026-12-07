@@ -32,7 +32,6 @@
     {
       "Name": "Lotus Control",
       "IncludeColorInName": true,
-      "Super": "combo",
       "Conditions": [
         {
           "Type": "InMainboard",

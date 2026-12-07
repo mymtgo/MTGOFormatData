@@ -1,7 +1,7 @@
 {
   "Name": "Beans Cascade",
   "IncludeColorInName": false,
-  "Super": "combo",
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

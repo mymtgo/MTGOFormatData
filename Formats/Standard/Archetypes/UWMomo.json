@@ -1,7 +1,7 @@
 {
   "Name": "Momo",
   "IncludeColorInName": true,
-  "Super": "tempo",
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

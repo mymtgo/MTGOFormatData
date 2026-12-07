@@ -1,7 +1,7 @@
 {
   "Name": "Azorius Momo",
   "IncludeColorInName": false,
-  "Super": "tempo",
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",

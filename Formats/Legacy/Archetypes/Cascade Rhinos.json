@@ -1,7 +1,7 @@
 {
   "Name": "Cascade Rhinos",
   "IncludeColorInName": true,
-  "Super": "midrange",
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "TwoOrMoreInMainboard",

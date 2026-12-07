@@ -1,7 +1,7 @@
 {
   "Name": "Cycling",
   "IncludeColorInName": true,
-  "Super": "control",
+  "Super": "combo",
   "Conditions": [
     {
       "Type": "InMainboard",

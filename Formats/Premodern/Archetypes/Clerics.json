@@ -1,7 +1,7 @@
 {
   "Name": "Clerics",
   "IncludeColorInName": true,
-  "Super": "combo",
+  "Super": "midrange",
   "Conditions": [
     {
       "Type": "InMainboard",

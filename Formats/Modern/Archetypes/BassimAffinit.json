@@ -1,7 +1,7 @@
 {
   "Name": "BasimAffinity",
   "IncludeColorInName": false,
-  "Super": "combo",
+  "Super": "aggro",
   "Conditions": [
     {
       "Type": "InMainboard",
