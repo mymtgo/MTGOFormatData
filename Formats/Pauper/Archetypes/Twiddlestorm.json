@@ -1,0 +1,19 @@
+{
+    "Name": "Twiddlestorm",
+    "IncludeColorInName": false,
+    "Super": "combo",
+    "Conditions": [
+        {
+            "Type": "OneOrMoreInMainboard",
+            "Cards": ["Twitch","Twiddle"]
+        },
+        {
+            "Type": "OneOrMoreInMainboard",
+            "Cards": ["Utopia Sprawl","Wild Growth","Fertile Ground"]
+        },
+        {
+            "Type": "TwoOrMoreInMainboard",
+            "Cards": ["Esper Sojourners","Vizier of Tumbling Sands","Lórien Revealed","Land Grant"]
+        }
+    ]
+}
